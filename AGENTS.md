@@ -1,0 +1,1 @@
+this color #00273F is logo outline, inside is the logo itself
